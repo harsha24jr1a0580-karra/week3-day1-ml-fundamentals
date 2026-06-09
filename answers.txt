@@ -1,0 +1,13 @@
+1. What is slope?
+
+Slope is represented by model coefficients.
+It shows how much marks change when a feature increases by one unit.
+
+2. What is intercept?
+
+Intercept is the starting value of the prediction equation.
+
+3. What do they mean?
+
+Coefficients show feature importance.
+Intercept shows the baseline prediction
